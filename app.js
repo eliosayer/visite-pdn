@@ -3,7 +3,7 @@ const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>(
 const I=p=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`; // tracés Lucide
 const IC={back:I('<path d="m15 18-6-6 6-6"/>'),next:I('<path d="m9 18 6-6-6-6"/>'),plus:I('<path d="M5 12h14M12 5v14"/>'),minus:I('<path d="M5 12h14"/>'),check:I('<path d="M20 6 9 17l-5-5"/>'),x:I('<path d="M18 6 6 18M6 6l12 12"/>'),edit:I('<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>'),find:I('<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>'),cam:I('<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/>'),img:I('<rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>')};
 const ENV=['Plafond','Murs','Portes','Poignées de porte','Sols','Siphon'];
-// Équipements par zone, dans l'ordre de fréquence constaté dans les PDN 1001 Repas d'E-care (relevé du 29/12/2026).
+// Équipements par zone, dans l'ordre de fréquence.
 // clé : [nom, équipements courants, équipements plus rares, noms proposés]
 const FROID='Étagères|Évaporateur|Échelle|Armoire négative|Armoire positive|Congélateur bahut',FROID2='Réfrigérateur|Table inox|Poubelle|Caisses de transport|Sonde de température';
 const VEST='Casiers|Lavabo|WC|Douche|Poubelle',VEST2='Sèche-mains|Portant à linge|Étagères';
