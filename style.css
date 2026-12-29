@@ -85,6 +85,8 @@ details button{width:100%}
 .sg{display:flex;flex-wrap:wrap;gap:6px}.sg:not(:empty){margin-top:8px}.sg button{min-height:38px;font-size:15px;padding:4px 12px}
 .f2{display:grid;grid-template-columns:1fr 1.6fr;gap:0 12px}.f2 .i:nth-child(n+3){grid-column:1/-1}
 
+.g small{font-size:14px;font-weight:500;color:var(--soft)}
+
 /* zones relevées */
 .path{list-style:none;margin:0;padding:0}
 .path button{width:100%;background:none;border-radius:0;border-bottom:1px solid var(--line);min-height:56px;padding:8px 14px 8px 0;text-align:start;gap:12px;font-weight:400}
